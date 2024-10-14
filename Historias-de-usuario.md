@@ -1,15 +1,11 @@
-# Historias de Usuario | Requerimientos de sistema
-***
-
-
-asdasdas
+### Historias de Usuario | Requerimientos de sistema
 
 ### 1.	Registro cuenta:
 
 ## •	Registro de usuario:
 
 # o	(HU-001) Registrar correo y contraseña:
-# Yo quierjisdnfsldf
+# Yo como usuario quiero poder registrarme con un correo y una contraseña para garantizar mi acceso a la aplicación.
 
 # o	(HU-002) Registrar correo empresarial:
 # Yo como empresa quiero poder utilizar mi correo empresarial en el registro para integrarme mejor a la aplicación y el sistema de mi empresa.
