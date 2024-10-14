@@ -1,6 +1,9 @@
 # Historias de Usuario | Requerimientos de sistema
 ***
 
+
+asdasdas
+
 ### 1.	Registro cuenta:
 
 ## •	Registro de usuario:
