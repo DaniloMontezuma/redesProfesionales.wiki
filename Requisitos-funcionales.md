@@ -1,7 +1,7 @@
 # 1. Registro y Autenticación de Usuarios:
 
-## > Los usuarios deben poder registrarse utilizando su dirección de correo electrónico, y/o cuentas de redes sociales (opcional).
-> # Implementar autenticación segura y recuperación de contraseñas.
+> > ## Los usuarios deben poder registrarse utilizando su dirección de correo electrónico, y/o cuentas de redes sociales (opcional).
+Implementar autenticación segura y recuperación de contraseñas.
 
 # 2. Perfil de Usuario:
 
