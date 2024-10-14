@@ -10,7 +10,7 @@
 
 # 3. Conexiones y Red de Contactos:
 
-## * Implementar un sistema de conexiones que permita a los usuarios enviar y recibir solicitudes de conexión.
+* ## Implementar un sistema de conexiones que permita a los usuarios enviar y recibir solicitudes de conexión.
 ## * Los usuarios deben poder gestionar sus conexiones y ver las actualizaciones de sus contactos en un feed de noticias.
 
 
