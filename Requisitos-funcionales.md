@@ -5,29 +5,29 @@
 
 # 2. Perfil de Usuario:
 
-## * Los usuarios deben poder crear y editar un perfil profesional que incluya información personal, experiencia laboral, educación, habilidades y certificaciones.
-## * Permitir la carga de una foto de perfil y un banner personalizado.
+* ## Los usuarios deben poder crear y editar un perfil profesional que incluya información personal, experiencia laboral, educación, habilidades y certificaciones.
+* ## Permitir la carga de una foto de perfil y un banner personalizado.
 
 # 3. Conexiones y Red de Contactos:
 
 * ## Implementar un sistema de conexiones que permita a los usuarios enviar y recibir solicitudes de conexión.
-## * Los usuarios deben poder gestionar sus conexiones y ver las actualizaciones de sus contactos en un feed de noticias.
+* ## Los usuarios deben poder gestionar sus conexiones y ver las actualizaciones de sus contactos en un feed de noticias.
 
 
 # 4. Publicaciones y Contenido:
 
-## * Permitir a los usuarios crear y publicar actualizaciones de estado, artículos y compartir contenido multimedia (imágenes, videos, documentos).
-## * Implementar una funcionalidad de “me gusta” y comentarios en publicaciones.
+* ## Permitir a los usuarios crear y publicar actualizaciones de estado, artículos y compartir contenido multimedia (imágenes, videos, documentos).
+* ## Implementar una funcionalidad de “me gusta” y comentarios en publicaciones.
 
 # 5. Búsqueda y Exploración de Perfiles:
 
-## * Implementar un motor de búsqueda para que los usuarios puedan buscar perfiles, empresas, y ofertas de empleo.
-## * Los resultados de búsqueda deben ser filtrables por diferentes criterios como ubicación, industria y nivel de experiencia.
+* ## Implementar un motor de búsqueda para que los usuarios puedan buscar perfiles, empresas, y ofertas de empleo.
+* ## Los resultados de búsqueda deben ser filtrables por diferentes criterios como ubicación, industria y nivel de experiencia.
 
 # 6. Ofertas de Empleo:
 
-## * Permitir a las empresas publicar ofertas de empleo y a los usuarios postularse a estas ofertas.
-## * Implementar una sección para que los usuarios puedan ver y gestionar sus postulaciones.
+* ## Permitir a las empresas publicar ofertas de empleo y a los usuarios postularse a estas ofertas.
+* ## Implementar una sección para que los usuarios puedan ver y gestionar sus postulaciones.
 
 # 7. Mensajería y Notificaciones:
 
