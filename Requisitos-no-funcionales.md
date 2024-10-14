@@ -1,4 +1,4 @@
-# 1. Adecuación funcional: (EC010, EC006)
+## 1. Adecuación funcional: (EC010, EC006)
 El sistema debe tener los requerimientos establecidos
 
 # -- Eficiencia de desempeño --
