@@ -3,20 +3,20 @@ El sistema debe tener los requerimientos establecidos
 
 -- Eficiencia de desempeño --
 
-3. Comportamiento temporal: (EC005, EC006, EC007)
+## 2. Comportamiento temporal: (EC005, EC006, EC007)
 El sistema tiene que ser rápido en tiempos de respuestas
 
-4. Escalabilidad: (EC004)
+## 3. Escalabilidad: (EC004)
 El sistema tiene que soportar una gran cantidad de datos
 
-- Compatibilidad: -
-6. Interoperabilidad: (EC002)
+# -- Compatibilidad --
+## 4. Interoperabilidad: (EC002)
 El sistema podrá acceder a aplicaciones de terceros en cualquier momento
 
-7. Usabilidad: (EC005)
+## 5. Usabilidad: (EC005)
 El sistema debe ser intuitivo y fácil de aprender
 
-- Aprendizaje -
+# -- Aprendizaje --
 9. Protección frente a errores de usuario: (EC015)
 El sistema debe tener precauciones en caso de que un usuario cometa un error en el sistema y que el sistema se pueda recuperar fácilmente
 
