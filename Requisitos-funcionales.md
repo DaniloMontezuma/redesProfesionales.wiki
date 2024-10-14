@@ -31,17 +31,20 @@
 
 # 7. Mensajería y Notificaciones:
 
-Implementar un sistema de mensajería para que los usuarios puedan comunicarse directamente con sus conexiones.
-Notificaciones en tiempo real sobre nuevas solicitudes de conexión, mensajes, y actualizaciones relevantes.
-Privacidad y Configuración de la Cuenta:
+* ## Implementar un sistema de mensajería para que los usuarios puedan comunicarse directamente con sus conexiones.
+* ## Notificaciones en tiempo real sobre nuevas solicitudes de conexión, mensajes, y actualizaciones relevantes.
 
-Permitir a los usuarios ajustar la privacidad de su perfil y decidir quién puede ver su información.
-Los usuarios deben poder gestionar sus configuraciones de cuenta y notificaciones.
-Integración con Otras Plataformas:
+# 8. Privacidad y Configuración de la Cuenta:
 
-Integrar la plataforma con servicios de terceros para importación de datos, como portafolios de trabajo y certificaciones profesionales.
-Implementar opciones para compartir perfiles y contenido en otras redes sociales.
-Interfaz y Experiencia de Usuario:
+* ## Permitir a los usuarios ajustar la privacidad de su perfil y decidir quién puede ver su información.
+* ## Los usuarios deben poder gestionar sus configuraciones de cuenta y notificaciones.
 
-Diseñar una interfaz de usuario intuitiva y amigable, adaptable a dispositivos móviles y de escritorio.
-Asegurar que el sistema sea accesible y cumpla con estándares de usabilidad.
+# 9. Integración con Otras Plataformas:
+
+* ## Integrar la plataforma con servicios de terceros para importación de datos, como portafolios de trabajo y certificaciones profesionales.
+* ## Implementar opciones para compartir perfiles y contenido en otras redes sociales.
+
+# 10. Interfaz y Experiencia de Usuario:
+
+* ## Diseñar una interfaz de usuario intuitiva y amigable, adaptable a dispositivos móviles y de escritorio.
+* ## Asegurar que el sistema sea accesible y cumpla con estándares de usabilidad.
