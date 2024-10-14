@@ -3,13 +3,13 @@
 
 ### 1.	Registro cuenta:
 
-•	Registro de usuario:
+## •	Registro de usuario:
 
-o	(HU-001) Registrar correo y contraseña:
-Yo como usuario quiero poder registrarme con un correo y una contraseña para garantizar mi acceso a la aplicación.
+# o	(HU-001) Registrar correo y contraseña:
+# Yo como usuario quiero poder registrarme con un correo y una contraseña para garantizar mi acceso a la aplicación.
 
-o	(HU-002) Registrar correo empresarial:
-Yo como empresa quiero poder utilizar mi correo empresarial en el registro para integrarme mejor a la aplicación y el sistema de mi empresa.
+# o	(HU-002) Registrar correo empresarial:
+# Yo como empresa quiero poder utilizar mi correo empresarial en el registro para integrarme mejor a la aplicación y el sistema de mi empresa.
 
 •	Registro de datos:
 
