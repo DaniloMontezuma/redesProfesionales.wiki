@@ -1,7 +1,7 @@
 # 1. Adecuación funcional: (EC010, EC006)
 El sistema debe tener los requerimientos establecidos
 
--- Eficiencia de desempeño --
+# -- Eficiencia de desempeño --
 
 ## 2. Comportamiento temporal: (EC005, EC006, EC007)
 El sistema tiene que ser rápido en tiempos de respuestas
