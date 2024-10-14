@@ -29,3 +29,17 @@
 
 # o	(HU-007) Crear cuenta:
 # Yo como usuario quiero que mi cuenta quede guardada dentro de la aplicación para garantizar mi acceso cuando vea necesario.
+
+
+### 2.	Inicio de sesión y autenticación:
+
+## •	Ingreso de credenciales:
+
+# o	(HU-008) Ingresar correo y contraseña:
+# Yo como usuario quiero una interfaz limpia y sencilla de entender para iniciar sesión en la aplicación
+
+## •	Autenticar ingreso:
+
+# o	(HU-009) Autenticar ingreso:
+# Yo como usuario quiero que el ingreso al sistema sea seguro para garantizar mi seguridad y la de otros usuarios
+
